@@ -110,7 +110,11 @@ int main() {
 
     // Insert new elements to demonstrate circular wrap-around
     q.enqueue(60);
+
+    
     q.enqueue(70);
+ 
+ 
     q.display();
 
     cout << "Front element is: " << q.peek() << endl;

@@ -15,8 +15,11 @@ class Teacher {
     }
 
     string name;
+
     string course;
+
     string dept;
+    
     string subject;
 
     void changeDept(string newDept) { 
